@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#18327a">
+<title>NEXTV 用户协议</title>
+<meta name="description" content="NEXTV（HarmonyOS NEXT 电视直播播放器）NEXTV 用户协议">
+<link rel="icon" href="icon.png">
+<style>
+:root{
+  --bg:#f4f6fb; --card:#ffffff; --ink:#131722; --ink-2:#3c4457; --ink-3:#7a8399;
+  --line:#e6eaf3; --accent:#2f6bff; --accent-2:#00a3ff; --accent-soft:#eef3ff;
+  --radius:18px; --maxw:880px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:
+  radial-gradient(900px 420px at 12% -8%, #dfe9ff 0%, rgba(223,233,255,0) 60%),
+  radial-gradient(760px 380px at 96% 0%, #d9f3ff 0%, rgba(217,243,255,0) 55%),
+  var(--bg);
+  color:var(--ink);font:16px/1.85 -apple-system,BlinkMacSystemFont,"HarmonyOS Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  -webkit-font-smoothing:antialiased;padding:0 16px 56px}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.topbar{max-width:var(--maxw);margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:20px 4px 0;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.2px;color:var(--ink)}
+.brand img{width:34px;height:34px;border-radius:9px;box-shadow:0 4px 14px rgba(47,107,255,.28)}
+.brand span small{display:block;font-weight:500;font-size:11px;color:var(--ink-3);letter-spacing:.6px;line-height:1.2}
+.nav{display:flex;gap:6px;flex-wrap:wrap}
+.nav a{font-size:13.5px;padding:7px 13px;border-radius:999px;color:var(--ink-2);border:1px solid transparent}
+.nav a:hover{background:#fff;border-color:var(--line);text-decoration:none}
+.nav a.on{background:var(--ink);color:#fff}
+main{max-width:var(--maxw);margin:18px auto 0}
+.sheet{background:var(--card);border:1px solid rgba(230,234,243,.9);border-radius:var(--radius);
+  box-shadow:0 1px 2px rgba(19,23,34,.04),0 18px 50px -18px rgba(31,52,110,.18);overflow:hidden}
+.hero{padding:40px 44px 30px;background:linear-gradient(135deg,#0f1c46 0%,#18327a 48%,#1e5bd6 100%);color:#fff;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-90px;top:-110px;width:340px;height:340px;border-radius:50%;
+  background:radial-gradient(circle at 35% 35%,rgba(0,196,255,.55),rgba(0,196,255,0) 70%)}
+.hero-kicker{font-size:12.5px;letter-spacing:2px;opacity:.78;text-transform:uppercase;margin-bottom:10px}
+.hero h1{margin:0;font-size:30px;line-height:1.3;letter-spacing:.5px;font-weight:700}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;position:relative;z-index:1}
+.chip{font-size:12.5px;line-height:1.5;padding:5px 11px;border-radius:999px;background:rgba(255,255,255,.14);
+  border:1px solid rgba(255,255,255,.22);color:#eaf1ff;backdrop-filter:blur(4px)}
+.chip-plain{background:rgba(255,255,255,.08)}
+.content{padding:34px 44px 44px}
+.toc{background:linear-gradient(180deg,#f8faff,#f3f7ff);border:1px solid var(--line);border-radius:14px;padding:18px 22px;margin:0 0 30px}
+.toc-title{font-size:12px;letter-spacing:2px;color:var(--ink-3);margin-bottom:8px}
+.toc ol{margin:0;padding-left:0;list-style:none;columns:2;column-gap:36px}
+.toc li{margin:4px 0;break-inside:avoid;font-size:14.5px}
+.toc a{color:var(--ink-2);font-size:14.5px}
+.toc a:hover{color:var(--accent)}
+.sec{padding-top:8px;scroll-margin-top:20px}
+.sec+.sec{margin-top:26px;border-top:1px dashed var(--line);padding-top:26px}
+h2{font-size:19px;line-height:1.5;margin:0 0 12px;letter-spacing:.3px;display:flex;align-items:center;gap:10px}
+h2::before{content:"";width:4px;height:18px;border-radius:3px;background:linear-gradient(180deg,var(--accent),var(--accent-2));flex:none}
+p{margin:9px 0;color:var(--ink-2)}
+p.sub{margin:6px 0 6px 2px;color:var(--ink-2)}
+p.note{font-size:14px;color:var(--ink-3);background:#fafbff;border-left:3px solid #dbe4ff;padding:8px 12px;border-radius:0 8px 8px 0}
+.caption{font-size:13px;color:var(--ink-3);margin:16px 0 8px;text-align:center}
+.table-wrap{overflow-x:auto;margin:10px 0 16px;border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:14.5px}
+th,td{padding:11px 14px;text-align:left;vertical-align:top;line-height:1.7;border-bottom:1px solid var(--line)}
+th{background:var(--accent-soft);color:#1d3f9e;font-weight:600;white-space:nowrap}
+tr:last-child td{border-bottom:none}
+td:first-child{color:var(--ink);font-weight:500}
+td:last-child{white-space:nowrap;color:var(--ink-2)}
+.sign{margin-top:26px;color:var(--ink-2);font-size:15px;text-align:right;line-height:1.9}
+.foot{max-width:var(--maxw);margin:22px auto 0;color:var(--ink-3);font-size:12.5px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:0 6px}
+.foot a{color:var(--ink-3)}
+/* 首页 */
+.home-hero{max-width:var(--maxw);margin:34px auto 0;text-align:center;padding:0 8px}
+.home-icon{width:84px;height:84px;border-radius:22px;box-shadow:0 16px 40px -12px rgba(30,91,214,.55)}
+.home-hero h1{font-size:34px;margin:18px 0 8px;letter-spacing:1px}
+.home-hero p{color:var(--ink-3);margin:0 auto;max-width:520px}
+.cards{max-width:var(--maxw);margin:34px auto 0;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px 26px 22px;
+  box-shadow:0 1px 2px rgba(19,23,34,.04),0 16px 40px -22px rgba(31,52,110,.22);transition:transform .18s ease,box-shadow .18s ease;color:inherit}
+.card:hover{transform:translateY(-3px);text-decoration:none;box-shadow:0 1px 2px rgba(19,23,34,.04),0 24px 50px -22px rgba(31,52,110,.34)}
+.card .ico{width:42px;height:42px;border-radius:12px;display:flex;align-items:center;justify-content:center;
+  background:linear-gradient(135deg,#eaf1ff,#e3f6ff);color:var(--accent);font-size:20px;margin-bottom:14px}
+.card h2{font-size:19px;margin:0 0 6px;display:block}
+.card h2::before{display:none}
+.card p{font-size:14px;color:var(--ink-3);margin:0}
+.card .go{display:inline-flex;align-items:center;gap:6px;margin-top:16px;color:var(--accent);font-size:14px;font-weight:600}
+@media (max-width:720px){
+  body{padding:0 12px 40px;font-size:15.5px;overflow-x:hidden}
+  .topbar{padding-top:14px;flex-wrap:wrap;gap:8px}
+  .nav a{padding:6px 10px;font-size:13px}
+  .foot{font-size:11.5px}
+  .hero{padding:28px 22px 24px}
+  .hero h1{font-size:24px}
+  .content{padding:24px 20px 34px}
+  .toc ol{columns:1}
+  .cards{grid-template-columns:1fr}
+  h2{font-size:17.5px}
+  .home-hero h1{font-size:28px}
+}
+@media print{
+  body{background:#fff;padding:0}
+  .sheet{box-shadow:none;border:none}
+  .topbar,.toc,.foot{display:none}
+  .hero{background:#fff;color:#000;padding:0 0 16px}
+  .hero h1{color:#000}
+  .chip{color:#333;border-color:#ccc;background:#f5f5f5}
+}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <a class="brand" href="index.html"><img src="icon.png" alt="NEXTV"><span>NEXTV<small>HARMONYOS NEXT</small></span></a>
+  <nav class="nav"><a href="index.html">首页</a><a href="privacy.html">隐私政策</a><a href="terms.html" class="on">用户协议</a></nav>
+</div>
+<main><div class="sheet"><header class="hero"><div class="hero-kicker">TERMS OF SERVICE</div><h1>NEXTV 用户协议</h1><div class="meta"><span class="chip">更新日期 2026 年 12 月 23 日</span><span class="chip">生效日期 2026 年 12 月 23 日</span><span class="chip chip-plain">适用应用：NEXTV（包名 com.versus.nextv）HarmonyOS NEXT 版本</span></div></header><div class="content"><nav class="toc"><div class="toc-title">目录</div><ol><li><a href="#s1">一、服务说明</a></li><li><a href="#s2">二、软件许可</a></li><li><a href="#s3">三、用户行为规范</a></li><li><a href="#s4">四、知识产权</a></li><li><a href="#s5">五、免责与责任限制</a></li><li><a href="#s6">六、隐私保护</a></li><li><a href="#s7">七、协议的变更、中止与终止</a></li><li><a href="#s8">八、未成年人保护</a></li><li><a href="#s9">九、法律适用与争议解决</a></li><li><a href="#s10">十、其他</a></li></ol></nav><p>欢迎使用 NEXTV。NEXTV 是一款运行于 HarmonyOS NEXT 的网络电视直播播放工具（以下简称“本应用”）。本协议是你与本应用开发者（以下简称“我们”）之间就下载、安装和使用本应用所订立的协议。请你仔细阅读全部条款，特别是以加粗标示的免责、责任限制与争议解决条款。你下载、安装或使用本应用，即表示你已阅读并同意受本协议约束；如你不同意，请停止使用并卸载本应用。</p><section class="sec" id="s1"><h2>一、服务说明</h2><p>1. 本应用提供以下功能：解析并播放你自行提供的 M3U 格式直播源；解析并展示你自行提供的 EPG 节目单；频道分组、收藏、搜索与台标匹配；DLNA 局域网投屏；界面主题、字号及横竖屏模式等显示设置。</p><p>2. 本应用仅提供播放工具，不提供、不运营、不托管任何直播源、电视频道、节目内容或节目单。你观看的全部内容均来自你自行添加的第三方直播源地址。本应用不保证任何直播源的可获得性、合法性、稳定性与画质。</p><p>3. 本应用不设账号体系，无需注册或登录即可使用。</p></section><section class="sec" id="s2"><h2>二、软件许可</h2><p>1. 在你遵守本协议的前提下，我们授予你一项个人的、非排他的、不可转让、不可转授权的许可，允许你在合法持有的设备上安装和使用本应用，仅限非商业目的的个人观看。</p><p>2. 未经我们书面许可，你不得对本应用进行反向工程、反编译、反汇编或以其他方式尝试获取源代码（法律法规明确允许的除外）；不得修改、翻译、改编、拆分本应用；不得复制、分发、出租、出借、出售或转授权本应用及其任何部分；不得删除或遮蔽本应用中的权利声明。</p><p>3. 本应用集成的开源组件按其各自许可证授权，具体见本协议第四条及本应用“设置—关于”中的开源声明。</p></section><section class="sec" id="s3"><h2>三、用户行为规范</h2><p>1. 你应确保所添加的直播源地址来源合法，并已获得相应授权。你不得添加、播放或传播含有违法违规或侵犯他人合法权益内容（包括但不限于淫秽色情、暴力恐怖、赌博诈骗、侵权盗版等）的直播源。</p><p>2. 你不得利用本应用从事任何违反法律法规或损害他人合法权益的行为，不得干扰、破坏本应用的正常运行，不得利用技术手段绕过本应用的许可限制。</p><p>3. 你使用 DLNA 投屏等功能与局域网内其他设备交互时，应确保你是相关设备的有权使用者。</p><p>4. 你违反本条约定引发的任何法律责任与纠纷由你自行承担；给我们造成损失的，你应依法予以赔偿。</p></section><section class="sec" id="s4"><h2>四、知识产权</h2><p>1. 本应用的界面设计、图标、程序代码、文字说明及相关资料的知识产权归我们所有，受法律保护。</p><p>2. 你通过本应用播放的直播流、频道名称、台标、节目单等内容的权利归各电视台、内容提供方或其他权利人所有，本应用不主张任何权利。</p><p>3. 本应用内置的频道台标素材来自开源项目 vircloud/TVLogo，仅用于帮助识别频道，相关台标、商标的权利归各电视台或权利人所有。如权利人认为使用不当，可通过本协议载明的联系方式通知我们，我们将及时处理。</p><p>4. 本应用使用的开源组件包括 libmpv（LGPL-2.1 及后续版本）、FFmpeg（LGPLv3）、libass 与 libplacebo，其著作权归各自作者所有，遵循各自许可证。</p></section><section class="sec" id="s5"><h2>五、免责与责任限制</h2><p>1. 本应用按“现状”和“现有”基础提供。在法律允许的最大范围内，我们不对本应用的适用性、无中断或无错误作出明示或默示担保。</p><p>2. 因直播源失效、节目单缺失、网络状况、设备性能、系统升级、第三方服务变更等非我们可控的原因，导致你无法观看或体验受损的，我们不承担责任。</p><p>3. 你理解并同意，本应用不生产、不审核、不控制任何直播内容。因你添加的直播源或其内容引发的任何权利主张、纠纷或损失，由你与相应权利人、内容提供方自行解决，我们不承担责任。</p><p>4. 在法律允许的范围内，我们对你使用本应用所产生的间接损失、附带损失、利润损失或数据损失不承担责任。</p><p>5. 本条不排除或限制依照法律规定不能排除或限制的责任。</p></section><section class="sec" id="s6"><h2>六、隐私保护</h2><p>我们重视你的隐私。本应用不收集、不上传你的个人信息，你的直播源配置、收藏与设置等数据仅保存在你的设备本地。详细说明请阅读《NEXTV 隐私政策》，该政策为本协议不可分割的组成部分。</p></section><section class="sec" id="s7"><h2>七、协议的变更、中止与终止</h2><p>1. 我们可能根据法律法规变化或产品功能调整适时修订本协议。修订后的协议将在本应用内或应用发布页面公布，并自公布之日起生效。若你在协议更新后继续使用本应用，视为你接受修订后的协议；如不同意，请停止使用并卸载本应用。</p><p>2. 你可在任何时候停止使用并卸载本应用，卸载后本协议终止。</p><p>3. 如你违反本协议，我们有权中止或终止向你提供本应用的使用许可。</p></section><section class="sec" id="s8"><h2>八、未成年人保护</h2><p>本应用面向一般公众。未成年人应在监护人的陪同和指导下阅读本协议并使用本应用，监护人应对未成年人的使用行为进行监督和指导。</p></section><section class="sec" id="s9"><h2>九、法律适用与争议解决</h2><p>1. 本协议的订立、效力、解释、履行及争议解决均适用中华人民共和国法律（不含冲突法规范）。</p><p>2. 因本协议引起的或与本协议有关的争议，双方应友好协商解决；协商不成的，任何一方可向有管辖权的人民法院提起诉讼。</p></section><section class="sec" id="s10"><h2>十、其他</h2><p>1. 本协议任一条款被认定为无效或不可执行的，不影响其他条款的效力。</p><p>2. 本协议各条款的标题仅为阅读方便而设，不影响条款的含义与解释。</p><p>3. 如对本协议有任何疑问、意见或投诉，可通过以下方式联系我们：</p><p class="sub">联系邮箱：<a href="mailto:jezone@qq.com">jezone@qq.com</a></p><p class="sub">开发者名称：张贺男</p><div class="sign">NEXTV 开发者</div><div class="sign">2026 年 12 月 23 日</div></section></div></div></main>
+<div class="foot">
+  <span>© 2026 NEXTV · 开发者 张贺男</span>
+  <span>包名 com.versus.nextv · 联系邮箱 <a href="mailto:jezone@qq.com">jezone@qq.com</a></span>
+</div>
+</body>
+</html>
