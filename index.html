@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#18327a">
+<title>NEXTV · 隐私与协议</title>
+<meta name="description" content="NEXTV（HarmonyOS NEXT 电视直播播放器）NEXTV · 隐私与协议">
+<link rel="icon" href="icon.png">
+<style>
+:root{
+  --bg:#f4f6fb; --card:#ffffff; --ink:#131722; --ink-2:#3c4457; --ink-3:#7a8399;
+  --line:#e6eaf3; --accent:#2f6bff; --accent-2:#00a3ff; --accent-soft:#eef3ff;
+  --radius:18px; --maxw:880px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:
+  radial-gradient(900px 420px at 12% -8%, #dfe9ff 0%, rgba(223,233,255,0) 60%),
+  radial-gradient(760px 380px at 96% 0%, #d9f3ff 0%, rgba(217,243,255,0) 55%),
+  var(--bg);
+  color:var(--ink);font:16px/1.85 -apple-system,BlinkMacSystemFont,"HarmonyOS Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  -webkit-font-smoothing:antialiased;padding:0 16px 56px}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.topbar{max-width:var(--maxw);margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:20px 4px 0;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.2px;color:var(--ink)}
+.brand img{width:34px;height:34px;border-radius:9px;box-shadow:0 4px 14px rgba(47,107,255,.28)}
+.brand span small{display:block;font-weight:500;font-size:11px;color:var(--ink-3);letter-spacing:.6px;line-height:1.2}
+.nav{display:flex;gap:6px;flex-wrap:wrap}
+.nav a{font-size:13.5px;padding:7px 13px;border-radius:999px;color:var(--ink-2);border:1px solid transparent}
+.nav a:hover{background:#fff;border-color:var(--line);text-decoration:none}
+.nav a.on{background:var(--ink);color:#fff}
+main{max-width:var(--maxw);margin:18px auto 0}
+.sheet{background:var(--card);border:1px solid rgba(230,234,243,.9);border-radius:var(--radius);
+  box-shadow:0 1px 2px rgba(19,23,34,.04),0 18px 50px -18px rgba(31,52,110,.18);overflow:hidden}
+.hero{padding:40px 44px 30px;background:linear-gradient(135deg,#0f1c46 0%,#18327a 48%,#1e5bd6 100%);color:#fff;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-90px;top:-110px;width:340px;height:340px;border-radius:50%;
+  background:radial-gradient(circle at 35% 35%,rgba(0,196,255,.55),rgba(0,196,255,0) 70%)}
+.hero-kicker{font-size:12.5px;letter-spacing:2px;opacity:.78;text-transform:uppercase;margin-bottom:10px}
+.hero h1{margin:0;font-size:30px;line-height:1.3;letter-spacing:.5px;font-weight:700}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;position:relative;z-index:1}
+.chip{font-size:12.5px;line-height:1.5;padding:5px 11px;border-radius:999px;background:rgba(255,255,255,.14);
+  border:1px solid rgba(255,255,255,.22);color:#eaf1ff;backdrop-filter:blur(4px)}
+.chip-plain{background:rgba(255,255,255,.08)}
+.content{padding:34px 44px 44px}
+.toc{background:linear-gradient(180deg,#f8faff,#f3f7ff);border:1px solid var(--line);border-radius:14px;padding:18px 22px;margin:0 0 30px}
+.toc-title{font-size:12px;letter-spacing:2px;color:var(--ink-3);margin-bottom:8px}
+.toc ol{margin:0;padding-left:0;list-style:none;columns:2;column-gap:36px}
+.toc li{margin:4px 0;break-inside:avoid;font-size:14.5px}
+.toc a{color:var(--ink-2);font-size:14.5px}
+.toc a:hover{color:var(--accent)}
+.sec{padding-top:8px;scroll-margin-top:20px}
+.sec+.sec{margin-top:26px;border-top:1px dashed var(--line);padding-top:26px}
+h2{font-size:19px;line-height:1.5;margin:0 0 12px;letter-spacing:.3px;display:flex;align-items:center;gap:10px}
+h2::before{content:"";width:4px;height:18px;border-radius:3px;background:linear-gradient(180deg,var(--accent),var(--accent-2));flex:none}
+p{margin:9px 0;color:var(--ink-2)}
+p.sub{margin:6px 0 6px 2px;color:var(--ink-2)}
+p.note{font-size:14px;color:var(--ink-3);background:#fafbff;border-left:3px solid #dbe4ff;padding:8px 12px;border-radius:0 8px 8px 0}
+.caption{font-size:13px;color:var(--ink-3);margin:16px 0 8px;text-align:center}
+.table-wrap{overflow-x:auto;margin:10px 0 16px;border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:14.5px}
+th,td{padding:11px 14px;text-align:left;vertical-align:top;line-height:1.7;border-bottom:1px solid var(--line)}
+th{background:var(--accent-soft);color:#1d3f9e;font-weight:600;white-space:nowrap}
+tr:last-child td{border-bottom:none}
+td:first-child{color:var(--ink);font-weight:500}
+td:last-child{white-space:nowrap;color:var(--ink-2)}
+.sign{margin-top:26px;color:var(--ink-2);font-size:15px;text-align:right;line-height:1.9}
+.foot{max-width:var(--maxw);margin:22px auto 0;color:var(--ink-3);font-size:12.5px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:0 6px}
+.foot a{color:var(--ink-3)}
+/* 首页 */
+.home-hero{max-width:var(--maxw);margin:34px auto 0;text-align:center;padding:0 8px}
+.home-icon{width:84px;height:84px;border-radius:22px;box-shadow:0 16px 40px -12px rgba(30,91,214,.55)}
+.home-hero h1{font-size:34px;margin:18px 0 8px;letter-spacing:1px}
+.home-hero p{color:var(--ink-3);margin:0 auto;max-width:520px}
+.cards{max-width:var(--maxw);margin:34px auto 0;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px 26px 22px;
+  box-shadow:0 1px 2px rgba(19,23,34,.04),0 16px 40px -22px rgba(31,52,110,.22);transition:transform .18s ease,box-shadow .18s ease;color:inherit}
+.card:hover{transform:translateY(-3px);text-decoration:none;box-shadow:0 1px 2px rgba(19,23,34,.04),0 24px 50px -22px rgba(31,52,110,.34)}
+.card .ico{width:42px;height:42px;border-radius:12px;display:flex;align-items:center;justify-content:center;
+  background:linear-gradient(135deg,#eaf1ff,#e3f6ff);color:var(--accent);font-size:20px;margin-bottom:14px}
+.card h2{font-size:19px;margin:0 0 6px;display:block}
+.card h2::before{display:none}
+.card p{font-size:14px;color:var(--ink-3);margin:0}
+.card .go{display:inline-flex;align-items:center;gap:6px;margin-top:16px;color:var(--accent);font-size:14px;font-weight:600}
+@media (max-width:720px){
+  body{padding:0 12px 40px;font-size:15.5px;overflow-x:hidden}
+  .topbar{padding-top:14px;flex-wrap:wrap;gap:8px}
+  .nav a{padding:6px 10px;font-size:13px}
+  .foot{font-size:11.5px}
+  .hero{padding:28px 22px 24px}
+  .hero h1{font-size:24px}
+  .content{padding:24px 20px 34px}
+  .toc ol{columns:1}
+  .cards{grid-template-columns:1fr}
+  h2{font-size:17.5px}
+  .home-hero h1{font-size:28px}
+}
+@media print{
+  body{background:#fff;padding:0}
+  .sheet{box-shadow:none;border:none}
+  .topbar,.toc,.foot{display:none}
+  .hero{background:#fff;color:#000;padding:0 0 16px}
+  .hero h1{color:#000}
+  .chip{color:#333;border-color:#ccc;background:#f5f5f5}
+}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <a class="brand" href="index.html"><img src="icon.png" alt="NEXTV"><span>NEXTV<small>HARMONYOS NEXT</small></span></a>
+  <nav class="nav"><a href="index.html" class="on">首页</a><a href="privacy.html">隐私政策</a><a href="terms.html">用户协议</a></nav>
+</div>
+<main>
+<section class="home-hero">
+  <img class="home-icon" src="icon.png" alt="NEXTV">
+  <h1>NEXTV</h1>
+  <p>鸿蒙原生电视直播播放器 · 隐私与协议中心<br>我们只做播放工具，不收集、不上传你的个人信息。</p>
+</section>
+<div class="cards">
+  <a class="card" href="privacy.html">
+    <div class="ico">🛡</div>
+    <h2>隐私政策</h2>
+    <p>说明本应用如何处理（以及不处理）你的信息、申请的权限及你的权利。</p>
+    <span class="go">阅读隐私政策 →</span>
+  </a>
+  <a class="card" href="terms.html">
+    <div class="ico">📄</div>
+    <h2>用户协议</h2>
+    <p>使用本应用前请阅读服务说明、软件许可、用户行为规范与免责条款。</p>
+    <span class="go">阅读用户协议 →</span>
+  </a>
+</div>
+</main>
+<div class="foot">
+  <span>© 2026 NEXTV · 开发者 张贺男</span>
+  <span>包名 com.versus.nextv · 联系邮箱 <a href="mailto:jezone@qq.com">jezone@qq.com</a></span>
+</div>
+</body>
+</html>
